@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Randevu sistemi</title>
+    <link rel="icon" type="png" href="Logo.png"></link>
+    <link rel="stylesheet" href="admin.css">
+    <script src="admin.js"></script>
+</head>
+<body>
+    <div class="baslık">
+        <div class="sag-baslık">
+            <h2>E-Randevu Yönetici Paneli</h2>
+        </div>
+        <button class="cıkıs-btn" onclick="logout()">🚪 Çıkış Yap</button>
+    </div>
+    
+    <div class="main">
+        <div class="panel-dashboard">
+            <h1>Admin Paneli</h1>
+            <p>Hoş geldiniz, <b>Yönetici</b> 👋</p>
+            <div class="kartlar">
+                <div class="kart">
+                    <h3>Toplam doktor</h3>
+                    <p id="doktorSayisi">0</p>
+                </div>
+                <div class="kart">
+                    <h3>Toplam hastalar</h3>
+                    <p id="hastaSayısı">0</p>
+                </div>
+                <div class="kart">
+                    <h3>Bugünkü randevular</h3>
+                    <p id="randevuSayisi">0</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="panel-section">
+            <h2>Doktor ekle</h2>
+            <form id="doktorform">
+                <input type="text" id ="docisim" placeholder="Ad Soyad" required>
+                <input type="text" id="docUnvan" placeholder="Unvan (Örn: Prof. Dr.)" required>
+                <input type="text" id="docTC" placeholder="TC Kimlik No" maxlength="11"
+                 oninput="this.value=this.value.replace(/[^0-9]/g, '')" required>
+                 <input type="tel" id="docTel" placeholder="Telefon (05xx xxx xx xx)" maxlength="11"
+                 oninput="this.value=this.value.replace(/[^0-9]/g, '')" required>
+                <input type="email" id="docEmail" placeholder="E-posta" required>
+                <input type="password" id="docPass" placeholder="Şifre" required>
+                <button type="submit">+Ekle</button>
+            </form>
+            <div class="list" id="doktorlist"></div>
+        </section>
+        
+        <section class="panel-section">
+            <h2>📅 Randevular</h2>
+            <p>Bekleyen randevuları onaylayabilir veya iptal edebilirsiniz.</p>
+            <table>
+                <thead>
+                <tr>
+                    <th>Hasta</th>
+                    <th>Doktor</th>
+                    <th>Türü</th><th>Tarih</th>
+                    <th>Saat</th>
+                    <th>Notlar</th><th>Durum</th>
+                    <th>İşlemler</th>
+                </tr>
+            </thead>
+            <tbody id="randevuTablo">
+            </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+</html>

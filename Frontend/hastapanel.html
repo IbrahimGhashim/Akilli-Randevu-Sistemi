@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Randevu Hasta Paneli</title>
+    <link rel="icon" type="image/png" href="Logo.png">
+    <link rel="stylesheet" href="hastapanel.css">   
+    <script src="hastapanel.js"></script>
+</head>
+<body>
+    <div class="baslık">
+        <div class="sag-baslık">
+            <h2>E-Randevu Hasta Paneli</h2>
+        </div>
+        <button class="cıkıs-btn" onclick="logout()">🚪 Çıkış Yap</button>
+    </div>
+
+    <div class="main">
+        <div class="hasta-dashboard">
+            <h1>Hoş Geldiniz, <span id="baslikAdSoyad">Sayın Hasta</span> 👋</h1>
+            <p>Kişisel randevularınızı buradan yönetebilirsiniz.</p>
+        </div>
+        
+        <section class="panel-section">
+            <h2>Yeni Randevu Al</h2>
+            <form id="randevuForm">
+                <select id="doktorSecim" required>
+                    <option value="">-- Hekim Seçiniz --</option>
+                </select>
+
+                <select id="randevuTuru" required>
+                    <option value="">-- Randevu Türü Seçiniz --</option>
+                    <option value="İlk Muayene">İlk Muayene</option>
+                    <option value="Diş Temizleme">Diş Temizleme</option>
+                    <option value="Kanal Tedavisi">Kanal Tedavisi</option>
+                    <option value="Diş Çekim">Diş Çekim</option>
+                    <option value="Protez">Protez</option>
+                    <option value="İmplant">İmplant</option>
+                </select>
+
+                <input type="date" id="randevuTarih" required>
+
+                <select id="randevuSaat" required>
+                    <option value="10:00">10:00</option>
+                    <option value="10:30">10:30</option>
+                    <option value="11:00">11:00</option>
+                    <option value="11:30">11:30</option>
+                    <option value="12:00">12:00</option>
+                    <option value="12:30">12:30</option>
+                    <option value="14:00">14:00</option>
+                    <option value="14:30">14:30</option>
+                    <option value="15:00">15:00</option>
+                    <option value="15:30">15:30</option>
+                    <option value="16:00">16:00</option>
+                    <option value="16:30">16:30</option>
+                    <option value="17:00">17:00</option>
+                    <option value="17:30">17:30</option>
+                    <option value="18:00">18:00</option>
+                    <option value="18:30">18:30</option>
+                    <option value="19:00">19:00</option>
+                    <option value="19:30">19:30</option>
+                    <option value="20:00">20:00</option>
+                    <option value="20:30">20:30</option>
+                    <option value="21:00">21:00</option>
+                </select>
+
+                <textarea id="randevuNot" placeholder="Notunuz (opsiyonel)..."></textarea>
+                
+                <button type="submit">Randevu Oluştur</button>
+            </form>
+        </section>
+
+        <section class="panel-section">
+            <h2>Mevcut Randevularınız</h2>
+            <table class="zaman-tablo">
+                <thead>
+                    <tr>
+                        <th>Doktor</th>
+                        <th>Türü</th>
+                        <th>Tarih</th>
+                        <th>Saat</th>
+                        <th>Notlar</th>
+                        <th>Durum</th>
+                        <th>İşlem</th>
+                    </tr>
+                </thead>
+                <tbody id="hastaRandevuTablo">
+                    </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+</html>

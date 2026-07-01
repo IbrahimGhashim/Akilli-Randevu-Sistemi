@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="png" href="Logo.png"></link>
+    <link rel="stylesheet" href="giriş.css">
+    <title>E-Randevu sistemi</title>
+</head>
+<body>
+    <div class="container">
+        <!--Sayfanın Logo Ve Başlıkları -->
+        <img src="Logo.png" alt="logo" width="65px">
+        <div class="başlık">E-Randevu</div>
+        <div class="altbaşlık">Akılı Online Diş Klinik randevu sistemi </div>
+        <!--Sekmeler-->
+        <div class="sekmeler">
+            <button class="sekme active" id="girişsekme">Giriş Yap</button>
+            <button class="sekme" id="kayıtsekme">Kayıt Ol</button>
+        </div>
+
+        <!--Giriş formu -->
+        <form id="Girişformu">
+            <div class="form-group">
+                <label for="email">E-posta</label>
+                <input type="email" id="email" placeholder="ornek@gmail.com" required >
+            </div>
+            <div class="form-group">
+                <label for="password">Şifre</label>
+                <input type="password" id="password" placeholder="••••••••" required>
+            </div>
+            <div style="text-align: right; margin-bottom: 10px;">
+            <a href="#" id="sifreUnuttumLink" style="color: #0099ff; text-decoration: none; font-size: 14px;">Şifremi Unuttum?</a>
+            </div>
+            <button type="submit" class="btn">Giriş Yap</button>
+        </form>
+
+        <!--Kayıt formu -->
+        <form id="Kayıtform" class="gizli">
+            <div class="form-group" >
+                <label for="isim">Ad </label>
+                <input type="text"  id="isim" placeholder="Adınız " required>
+            </div>
+            <div class="form-group" >
+                <label for="soyad">Soyad</label>
+                <input type="text"  id="soyad" placeholder="Soyadınız " required>
+            </div>
+            <div class="form-group">
+                <label for="TC">TC Kimlik Numarası</label>
+                <input type="text" id="TC" placeholder="xxxxxxxxxxx" maxlength="11"
+                pattern="\d{11}" oninput="this.value=this.value.replace(/[^0-9]/g, '')" required>
+            </div>
+            <div class="form-group">
+                <label for="telefon">Telefon Numarası</label>
+                <input type="tel" id="telefon" placeholder="05xx xxx xx xx" maxlength="11"
+                 oninput="this.value=this.value.replace(/[^0-9]/g, '')" required>
+            </div>
+            <div class="form-group">
+                <label for="email2">E-posta</label>
+                <input type="email" id="email2" placeholder="ornek@gmail.com" required>
+            </div>
+            <div class="form-group">
+                <label for="password2">Şifre</label>
+                <input type="password" id="password2" maxlength="15" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="btn">Kayıt Ol</button>
+        </form>
+        <!--Şife sıfırlamma -->
+        <form id="SifreSifirlamaForm" class="gizli">
+    <h3 style="color: #0099ff; margin-bottom: 15px;">Şifre Sıfırlama</h3>
+    <p style="font-size: 13px; color: #666; margin-bottom: 15px;">Güvenliğiniz için lütfen kayıtlı bilgilerinizi doğrulayın.</p>
+
+    <div class="form-group">
+        <label>E-posta</label>
+        <input type="email" id="resetEmail" placeholder="ornek@gmail.com" required>
+    </div>
+    <div class="form-group">
+        <label>TC Kimlik No</label>
+        <input type="text" id="resetTC" placeholder="xxxxxxxxxxx" maxlength="11"
+                 oninput="this.value=this.value.replace(/[^0-9]/g, '')"  required>
+    </div>
+    <div class="form-group">
+        <label>Telefon</label>
+        <input type="tel" id="resetTelefon" placeholder="05xx xxx xx xx" maxlength="11"
+                 oninput="this.value=this.value.replace(/[^0-9]/g, '')"  required>
+    </div>
+    <div class="form-group">
+        <label>Yeni Şifre</label>
+        <input type="password" id="resetYeniSifre" placeholder="Yeni şifreniz" required>
+    </div>
+
+    <button type="submit" class="btn">Şifreyi Güncelle</button>
+
+    <div style="text-align: center; margin-top: 15px;">
+        <a href="#" id="iptalLink" style="color: #666; text-decoration: none; font-size: 14px;">İptal ve Geri Dön</a>
+    </div>
+</form>
+    </div>
+    <script src="giriş.js"></script>
+</body>
+</html>

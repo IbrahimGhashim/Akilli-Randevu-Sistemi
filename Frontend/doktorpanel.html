@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Randevu Doktor Paneli</title>
+    <link rel="icon" type="png" href="Logo.png">
+    <link rel="stylesheet" href="doktorpanel.css">
+</head>
+<body>
+    <div class="baslık">
+        <div class="sag-baslık">
+            <h2>E-Randevu Doktor Paneli</h2>
+        </div>
+        <button class="cıkıs-btn" onclick="logout()">🚪 Çıkış Yap</button>
+    </div>
+    <div class="main">
+        <div id="doctor-dashboard">
+            <h1>Doktor Paneli</h1>
+            <p>Hoş geldiniz, <b id="doktorBaslikAd">Yükleniyor...</b> 👋</p>
+            
+            <div class="kartlar">
+                <div class="kart">
+                    <h3>Toplam Hasta</h3>
+                    <p id="hastaSayisi">0</p>
+                </div>
+                <div class="kart">
+                    <h3>Bugünkü Randevu</h3>
+                    <p id="bugunuRandevu">0</p>
+                </div>
+                <div class="kart">
+                    <h3>Bekleyen Randevu</h3>
+                    <p id="bekleyenRandevu">0</p>
+                </div>
+            </div>
+        </div>
+        <div id="doctor-appointments">
+            <section class="panel-section">
+                <h1>📅 Randevularım</h1>
+                <p>Bekleyen randevuları onaylayabilir veya iptal edebilirsiniz.</p>
+                <h2>Randevularım</h2>
+        <table>
+            <thead>
+                 <tr>
+            <th>Hasta</th>
+            <th>Tarih</th>
+            <th>Saat</th>
+            <th>Tür</th>
+            <th>Notlar</th>
+            <th>Durum</th>
+            <th>İşlem</th>
+                </tr>
+            </thead>
+            <tbody id="doktorRandevuTablo"></tbody>
+        </table>
+
+            </section>
+        </div>
+    </div>
+    <script src="doktorpanel.js"></script>
+</body>
+</html>
