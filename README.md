@@ -50,7 +50,28 @@ Bu proje, diş kliniği için geliştirilmiş web tabanlı bir online randevu ve
 
 \- Responsive web arayüzü
 
+## Ekran Görüntüleri
 
+### Giriş Ekranı
+![Giriş Ekranı](screenshots/giris.jpeg)
+
+### Kayıt Ekranı
+![Kayıt Ekranı](screenshots/kayit.jpeg)
+
+### Şifre Sıfırlama Ekranı
+![Şifre Sıfırlama Ekranı](screenshots/sifre-sifirlama.jpeg)
+
+### Admin Paneli
+![Admin Paneli](screenshots/admin-panel.jpeg)
+
+### Doktor Paneli
+![Doktor Paneli](screenshots/doktor-panel.jpeg)
+
+### Hasta Paneli
+![Hasta Paneli](screenshots/hasta-panel.jpeg)
+
+### Randevular Ekranı
+![Randevular Ekranı](screenshots/randevular.jpeg)
 
 \## Proje Yapısı
 
